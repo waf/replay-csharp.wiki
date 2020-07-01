@@ -1,5 +1,3 @@
-# Usage
-
 ### Minimum Requirements
 
 - Windows 10
